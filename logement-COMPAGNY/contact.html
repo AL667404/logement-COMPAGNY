@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Logements & Co</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="bg-gradient"></div>
+  <div id="bg-shapes"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.JPG" alt="Logo" height="20px" width="15px" />
+        <span>Logements & Co</span>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+      <button class="menu-toggle" aria-label="ouvrir menu">☰</button>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <section class="contact-info">
+      <h1>Contactez-nous</h1>
+      <p>Pour toute demande, cite le logement qui t'intéresse et nous reviendrons vers toi.</p>
+
+      <div class="contact-cards">
+        <div class="contact-card">
+          <h3>Email</h3>
+          <!-- Remplace TON_EMAIL@exemple.com par ton email -->
+          <p><a id="contact-email" href="mailto:ngiladjpey@gmail.com">ngiladjpey@gmail.com</a></p>
+        </div>
+        <div class="contact-card">
+          <h3>Téléphone</h3>
+          <!-- Remplace +2376XXXXXXXX par ton numéro -->
+          <p><a id="contact-tel" href="tel:">+237 692335436</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h2>Envoyer un message</h2>
+      <!-- Formulaire simple : le JS construira un mailto: pour ouvrir le client mail de l'utilisateur -->
+      <form id="contactForm">
+        <label>Nom
+          <input type="text" name="name" required />
+        </label>
+        <label>Email
+          <input type="email" name="email" required />
+        </label>
+        <label>Sujet
+          <input type="text" name="subject" required />
+        </label>
+        <label>Message
+          <textarea name="message" rows="6" required></textarea>
+        </label>
+        <div class="form-actions">
+          <button type="submit" class="btn">Envoyer</button>
+          <button type="reset" class="btn outline">Effacer</button>
+        </div>
+        <p class="hint">Le bouton <em>Envoyer</em> ouvrira ton client mail avec le message pré-rempli (ou utilisera webmail).</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year-3"></span> Logements & Co — Tous droits réservés</p>
+      <div class="footer-contacts">
+        <a href="mailto:TON_EMAIL@exemple.com">ngiladjpey@gmail.com</a>
+        <span>•</span>
+        <a href="tel:+2376XXXXXXXX">+237692335436</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
